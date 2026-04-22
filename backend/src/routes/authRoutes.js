@@ -54,6 +54,7 @@ router.delete('/admin/users/:userId', adminDeleteUser);
 router.get('/admin/stats', adminGetStats);
 router.post('/admin/create', adminCreateUser);
 router.put('/profile', updateProfile);
-router.put('/change-password', changePassword);
+router.put('/change-password', changePassword)
+;
 
 module.exports = router;

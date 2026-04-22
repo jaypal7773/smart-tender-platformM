@@ -689,3 +689,11 @@
 2026-04-22T08:34:38.183Z [INFO]: Database indexes created successfully 
 2026-04-22T08:34:38.188Z [INFO]: Server running on port 5001 
 2026-04-22T08:34:38.189Z [INFO]: Environment: development 
+2026-04-22T09:14:16.657Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T09:14:16.712Z [INFO]: Database indexes created successfully 
+2026-04-22T09:14:16.719Z [INFO]: Server running on port 5000 
+2026-04-22T09:14:16.719Z [INFO]: Environment: development 
+2026-04-22T09:19:20.457Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T09:19:20.500Z [INFO]: Database indexes created successfully 
+2026-04-22T09:19:20.505Z [INFO]: Server running on port 5000 
+2026-04-22T09:19:20.505Z [INFO]: Environment: development 

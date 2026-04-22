@@ -47,6 +47,7 @@ app.use('/api/dashboard', dashboardRoutes);
 // Stats route (protected)
 app.get('/api/admin/stats', protect, statsController.getAdminStats);
 
+
 // Health check
 app.get('/health', (req, res) => {
     res.status(200).json({ status: 'OK', timestamp: new Date().toISOString(), uptime: process.uptime() });
