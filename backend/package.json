@@ -1,16 +1,15 @@
 {
-  "name": "smart-tender-platform-backend",
+  "name": "smart-tender-backend",
   "version": "1.0.0",
   "description": "Backend for Smart Tender Intelligence Platform",
   "main": "src/app.js",
   "scripts": {
     "dev": "nodemon src/app.js",
     "start": "node src/app.js",
-    "dev-all": "concurrently \"npm run dev\" \"cd ../frontend && npm run dev\"",
-    "seed:rules": "node src/scripts/seedRules.js",
-    "seed:company": "node src/scripts/seedCompany.js",
-    "seed:users": "node src/scripts/seedUsers.js",
-    "seed:tenders": "node src/scripts/seedTenders.js"
+    "vercel-build": "npm install"
+  },
+  "engines": {
+    "node": "20.x"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",

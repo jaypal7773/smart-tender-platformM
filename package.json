@@ -2,13 +2,12 @@
   "name": "smart-tender-platform",
   "version": "1.0.0",
   "scripts": {
-    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
-    "backend": "cd backend && npm run dev",
-    "frontend": "cd frontend && npm run dev",
-    "kill": "taskkill /f /im node.exe",
-    "install-all": "cd backend && npm install && cd ../frontend && npm install"
+    "vercel-build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "cd backend && npm install",
+    "build:frontend": "cd frontend && npm install && npm run build",
+    "deploy": "vercel --prod"
   },
-  "devDependencies": {
-    "concurrently": "^8.2.2"
+  "engines": {
+    "node": "20.x"
   }
 }
