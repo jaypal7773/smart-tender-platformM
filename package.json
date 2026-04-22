@@ -2,10 +2,10 @@
   "name": "smart-tender-platform",
   "version": "1.0.0",
   "scripts": {
-    "vercel-build": "npm run build:backend && npm run build:frontend",
-    "build:backend": "cd backend && npm install",
+    "vercel-build": "npm run build:api && npm run build:frontend",
+    "build:api": "cd api && npm install",
     "build:frontend": "cd frontend && npm install && npm run build",
-    "deploy": "vercel --prod"
+    "start": "cd api && node src/app.js"
   },
   "engines": {
     "node": "20.x",
