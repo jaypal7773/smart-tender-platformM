@@ -1,0 +1,675 @@
+2026-04-21T10:18:26.774Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T10:18:27.350Z [INFO]: Database indexes created successfully 
+2026-04-21T10:18:27.358Z [INFO]: Server running on port 5000 
+2026-04-21T10:18:27.359Z [INFO]: Environment: development 
+2026-04-21T10:18:42.664Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T10:18:42.726Z [INFO]: Database indexes created successfully 
+2026-04-21T10:18:42.732Z [INFO]: Server running on port 5000 
+2026-04-21T10:18:42.733Z [INFO]: Environment: development 
+2026-04-21T10:24:25.371Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T10:24:25.423Z [INFO]: Database indexes created successfully 
+2026-04-21T10:24:25.431Z [INFO]: Server running on port 5000 
+2026-04-21T10:24:25.431Z [INFO]: Environment: development 
+2026-04-21T10:54:03.452Z [ERROR]: SyntaxError: Bad control character in string literal in JSON at position 65 (line 3 column 32)
+    at JSON.parse (<anonymous>)
+    at parse (D:\tender-management-system\backend\node_modules\body-parser\lib\types\json.js:89:19)
+    at D:\tender-management-system\backend\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (D:\tender-management-system\backend\node_modules\raw-body\index.js:231:16)
+    at done (D:\tender-management-system\backend\node_modules\raw-body\index.js:220:7)
+    at IncomingMessage.onEnd (D:\tender-management-system\backend\node_modules\raw-body\index.js:280:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) 
+2026-04-21T11:56:50.615Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T11:56:50.677Z [INFO]: Database indexes created successfully 
+2026-04-21T11:56:50.687Z [INFO]: Server running on port 5000 
+2026-04-21T11:56:50.687Z [INFO]: Environment: development 
+2026-04-21T12:35:09.029Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T12:35:09.079Z [INFO]: Database indexes created successfully 
+2026-04-21T12:35:09.082Z [INFO]: Server running on port 5000 
+2026-04-21T12:35:09.082Z [INFO]: Environment: development 
+2026-04-21T12:35:26.577Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T12:35:26.619Z [INFO]: Database indexes created successfully 
+2026-04-21T12:35:26.622Z [INFO]: Server running on port 5000 
+2026-04-21T12:35:26.622Z [INFO]: Environment: development 
+2026-04-21T12:53:51.955Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T12:53:51.999Z [INFO]: Database indexes created successfully 
+2026-04-21T12:53:52.004Z [INFO]: Server running on port 5000 
+2026-04-21T12:53:52.004Z [INFO]: Environment: development 
+2026-04-21T12:54:15.038Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T12:54:15.084Z [INFO]: Database indexes created successfully 
+2026-04-21T12:54:15.087Z [INFO]: Server running on port 5000 
+2026-04-21T12:54:15.088Z [INFO]: Environment: development 
+2026-04-21T12:54:21.350Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T12:54:21.384Z [INFO]: Database indexes created successfully 
+2026-04-21T12:54:21.387Z [INFO]: Server running on port 5000 
+2026-04-21T12:54:21.388Z [INFO]: Environment: development 
+2026-04-21T12:54:37.339Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T12:54:37.380Z [INFO]: Database indexes created successfully 
+2026-04-21T12:54:37.383Z [INFO]: Server running on port 5000 
+2026-04-21T12:54:37.384Z [INFO]: Environment: development 
+2026-04-21T12:59:19.551Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T12:59:19.593Z [INFO]: Database indexes created successfully 
+2026-04-21T12:59:19.598Z [INFO]: Server running on port 5000 
+2026-04-21T12:59:19.599Z [INFO]: Environment: development 
+2026-04-21T13:15:12.340Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T13:15:12.374Z [INFO]: Database indexes created successfully 
+2026-04-21T13:15:12.378Z [INFO]: Server running on port 5000 
+2026-04-21T13:15:12.378Z [INFO]: Environment: development 
+2026-04-21T16:11:39.324Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T16:11:39.387Z [INFO]: Database indexes created successfully 
+2026-04-21T16:11:39.393Z [INFO]: Server running on port 5000 
+2026-04-21T16:11:39.394Z [INFO]: Environment: development 
+2026-04-21T16:37:28.439Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T16:37:28.507Z [INFO]: Database indexes created successfully 
+2026-04-21T16:37:28.513Z [INFO]: Server running on port 5000 
+2026-04-21T16:37:28.514Z [INFO]: Environment: development 
+2026-04-21T16:37:53.199Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T16:37:53.258Z [INFO]: Database indexes created successfully 
+2026-04-21T16:37:53.263Z [INFO]: Server running on port 5000 
+2026-04-21T16:37:53.263Z [INFO]: Environment: development 
+2026-04-21T16:49:20.817Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T16:49:20.884Z [INFO]: Database indexes created successfully 
+2026-04-21T16:49:20.892Z [INFO]: Server running on port 5000 
+2026-04-21T16:49:20.893Z [INFO]: Environment: development 
+2026-04-21T16:50:31.088Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T16:50:31.136Z [INFO]: Database indexes created successfully 
+2026-04-21T16:50:31.142Z [INFO]: Server running on port 5000 
+2026-04-21T16:50:31.143Z [INFO]: Environment: development 
+2026-04-21T17:02:58.507Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T17:02:58.560Z [INFO]: Database indexes created successfully 
+2026-04-21T17:02:58.565Z [INFO]: Server running on port 5000 
+2026-04-21T17:02:58.565Z [INFO]: Environment: development 
+2026-04-21T17:08:00.846Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T17:08:00.905Z [INFO]: Database indexes created successfully 
+2026-04-21T17:08:00.911Z [INFO]: Server running on port 5000 
+2026-04-21T17:08:00.912Z [INFO]: Environment: development 
+2026-04-21T17:08:44.591Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T17:08:44.644Z [INFO]: Database indexes created successfully 
+2026-04-21T17:08:44.649Z [INFO]: Server running on port 5000 
+2026-04-21T17:08:44.650Z [INFO]: Environment: development 
+2026-04-21T17:08:51.797Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T17:08:51.849Z [INFO]: Database indexes created successfully 
+2026-04-21T17:08:51.854Z [INFO]: Server running on port 5000 
+2026-04-21T17:08:51.854Z [INFO]: Environment: development 
+2026-04-21T17:11:59.967Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T17:12:00.030Z [INFO]: Database indexes created successfully 
+2026-04-21T17:12:00.035Z [INFO]: Server running on port 5000 
+2026-04-21T17:12:00.036Z [INFO]: Environment: development 
+2026-04-21T17:12:48.205Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T17:12:48.261Z [INFO]: Database indexes created successfully 
+2026-04-21T17:12:48.266Z [INFO]: Server running on port 5000 
+2026-04-21T17:12:48.266Z [INFO]: Environment: development 
+2026-04-21T17:13:12.149Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T17:13:12.201Z [INFO]: Database indexes created successfully 
+2026-04-21T17:13:12.205Z [INFO]: Server running on port 5000 
+2026-04-21T17:13:12.206Z [INFO]: Environment: development 
+2026-04-21T17:13:24.070Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T17:13:24.131Z [INFO]: Database indexes created successfully 
+2026-04-21T17:13:24.136Z [INFO]: Server running on port 5000 
+2026-04-21T17:13:24.137Z [INFO]: Environment: development 
+2026-04-21T17:14:27.976Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T17:14:28.025Z [INFO]: Database indexes created successfully 
+2026-04-21T17:14:28.029Z [INFO]: Server running on port 5000 
+2026-04-21T17:14:28.030Z [INFO]: Environment: development 
+2026-04-21T17:26:25.957Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T17:26:26.015Z [INFO]: Database indexes created successfully 
+2026-04-21T17:26:26.020Z [INFO]: Server running on port 5000 
+2026-04-21T17:26:26.020Z [INFO]: Environment: development 
+2026-04-21T17:27:11.360Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T17:27:11.413Z [INFO]: Database indexes created successfully 
+2026-04-21T17:27:11.419Z [INFO]: Server running on port 5000 
+2026-04-21T17:27:11.419Z [INFO]: Environment: development 
+2026-04-21T17:46:27.814Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T17:46:27.871Z [INFO]: Database indexes created successfully 
+2026-04-21T17:46:27.878Z [INFO]: Server running on port 5000 
+2026-04-21T17:46:27.879Z [INFO]: Environment: development 
+2026-04-21T18:32:35.768Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T18:32:35.836Z [INFO]: Database indexes created successfully 
+2026-04-21T18:32:35.840Z [INFO]: Server running on port 5000 
+2026-04-21T18:32:35.841Z [INFO]: Environment: development 
+2026-04-21T18:58:52.772Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T18:58:52.806Z [INFO]: Database indexes created successfully 
+2026-04-21T18:58:52.809Z [INFO]: Server running on port 5000 
+2026-04-21T18:58:52.809Z [INFO]: Environment: development 
+2026-04-21T19:14:34.611Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:14:34.656Z [INFO]: Database indexes created successfully 
+2026-04-21T19:14:34.660Z [INFO]: Server running on port 5000 
+2026-04-21T19:14:34.661Z [INFO]: Environment: development 
+2026-04-21T19:16:26.633Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:16:26.676Z [INFO]: Database indexes created successfully 
+2026-04-21T19:16:26.679Z [INFO]: Server running on port 5000 
+2026-04-21T19:16:26.679Z [INFO]: Environment: development 
+2026-04-21T19:16:43.449Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:16:43.498Z [INFO]: Database indexes created successfully 
+2026-04-21T19:16:43.502Z [INFO]: Server running on port 5000 
+2026-04-21T19:16:43.502Z [INFO]: Environment: development 
+2026-04-21T19:26:32.017Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:26:32.069Z [INFO]: Database indexes created successfully 
+2026-04-21T19:26:32.078Z [INFO]: Server running on port 5000 
+2026-04-21T19:26:32.079Z [INFO]: Environment: development 
+2026-04-21T19:26:44.167Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:26:44.204Z [INFO]: Database indexes created successfully 
+2026-04-21T19:26:44.208Z [INFO]: Server running on port 5000 
+2026-04-21T19:26:44.209Z [INFO]: Environment: development 
+2026-04-21T19:27:31.545Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:27:31.576Z [INFO]: Database indexes created successfully 
+2026-04-21T19:27:31.579Z [INFO]: Server running on port 5000 
+2026-04-21T19:27:31.580Z [INFO]: Environment: development 
+2026-04-21T19:27:35.862Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:27:35.910Z [INFO]: Database indexes created successfully 
+2026-04-21T19:27:35.914Z [INFO]: Server running on port 5000 
+2026-04-21T19:27:35.914Z [INFO]: Environment: development 
+2026-04-21T19:27:52.713Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:27:52.750Z [INFO]: Database indexes created successfully 
+2026-04-21T19:27:52.752Z [INFO]: Server running on port 5000 
+2026-04-21T19:27:52.753Z [INFO]: Environment: development 
+2026-04-21T19:28:23.207Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:28:23.244Z [INFO]: Database indexes created successfully 
+2026-04-21T19:28:23.247Z [INFO]: Server running on port 5000 
+2026-04-21T19:28:23.248Z [INFO]: Environment: development 
+2026-04-21T19:33:33.254Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:33:33.303Z [INFO]: Database indexes created successfully 
+2026-04-21T19:33:33.307Z [INFO]: Server running on port 5000 
+2026-04-21T19:33:33.308Z [INFO]: Environment: development 
+2026-04-21T19:33:37.721Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:33:37.764Z [INFO]: Database indexes created successfully 
+2026-04-21T19:33:37.769Z [INFO]: Server running on port 5000 
+2026-04-21T19:33:37.770Z [INFO]: Environment: development 
+2026-04-21T19:33:58.356Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:33:58.399Z [INFO]: Database indexes created successfully 
+2026-04-21T19:33:58.402Z [INFO]: Server running on port 5000 
+2026-04-21T19:33:58.403Z [INFO]: Environment: development 
+2026-04-21T19:45:23.335Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T19:45:23.385Z [INFO]: Database indexes created successfully 
+2026-04-21T19:45:23.390Z [INFO]: Server running on port 5000 
+2026-04-21T19:45:23.390Z [INFO]: Environment: development 
+2026-04-21T20:00:40.343Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:00:40.399Z [INFO]: Database indexes created successfully 
+2026-04-21T20:00:40.404Z [INFO]: Server running on port 5000 
+2026-04-21T20:00:40.404Z [INFO]: Environment: development 
+2026-04-21T20:00:44.831Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:00:44.874Z [INFO]: Database indexes created successfully 
+2026-04-21T20:00:44.878Z [INFO]: Server running on port 5000 
+2026-04-21T20:00:44.879Z [INFO]: Environment: development 
+2026-04-21T20:01:32.030Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:01:32.067Z [INFO]: Database indexes created successfully 
+2026-04-21T20:01:32.072Z [INFO]: Server running on port 5000 
+2026-04-21T20:01:32.072Z [INFO]: Environment: development 
+2026-04-21T20:02:03.024Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:02:03.077Z [INFO]: Database indexes created successfully 
+2026-04-21T20:02:03.082Z [INFO]: Server running on port 5000 
+2026-04-21T20:02:03.083Z [INFO]: Environment: development 
+2026-04-21T20:03:40.572Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:03:40.629Z [INFO]: Database indexes created successfully 
+2026-04-21T20:03:40.633Z [INFO]: Server running on port 5000 
+2026-04-21T20:03:40.634Z [INFO]: Environment: development 
+2026-04-21T20:03:51.321Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:03:51.364Z [INFO]: Database indexes created successfully 
+2026-04-21T20:03:51.367Z [INFO]: Server running on port 5000 
+2026-04-21T20:03:51.368Z [INFO]: Environment: development 
+2026-04-21T20:04:28.942Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:04:28.994Z [INFO]: Database indexes created successfully 
+2026-04-21T20:04:28.997Z [INFO]: Server running on port 5000 
+2026-04-21T20:04:28.998Z [INFO]: Environment: development 
+2026-04-21T20:04:37.885Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:04:37.936Z [INFO]: Database indexes created successfully 
+2026-04-21T20:04:37.940Z [INFO]: Server running on port 5000 
+2026-04-21T20:04:37.940Z [INFO]: Environment: development 
+2026-04-21T20:10:06.665Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:10:06.787Z [INFO]: Database indexes created successfully 
+2026-04-21T20:10:06.796Z [INFO]: Server running on port 5000 
+2026-04-21T20:10:06.797Z [INFO]: Environment: development 
+2026-04-21T20:10:23.891Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:10:23.936Z [INFO]: Database indexes created successfully 
+2026-04-21T20:10:23.940Z [INFO]: Server running on port 5000 
+2026-04-21T20:10:23.940Z [INFO]: Environment: development 
+2026-04-21T20:10:32.917Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:10:32.966Z [INFO]: Database indexes created successfully 
+2026-04-21T20:10:32.970Z [INFO]: Server running on port 5000 
+2026-04-21T20:10:32.970Z [INFO]: Environment: development 
+2026-04-21T20:25:56.114Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:25:56.157Z [INFO]: Database indexes created successfully 
+2026-04-21T20:25:56.161Z [INFO]: Server running on port 5000 
+2026-04-21T20:25:56.161Z [INFO]: Environment: development 
+2026-04-21T20:45:03.849Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:45:03.890Z [INFO]: Database indexes created successfully 
+2026-04-21T20:45:03.895Z [INFO]: Server running on port 5000 
+2026-04-21T20:45:03.896Z [INFO]: Environment: development 
+2026-04-21T20:45:36.837Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:45:36.873Z [INFO]: Database indexes created successfully 
+2026-04-21T20:45:36.878Z [INFO]: Server running on port 5000 
+2026-04-21T20:45:36.878Z [INFO]: Environment: development 
+2026-04-21T20:46:41.097Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:46:41.130Z [INFO]: Database indexes created successfully 
+2026-04-21T20:46:41.134Z [INFO]: Server running on port 5000 
+2026-04-21T20:46:41.135Z [INFO]: Environment: development 
+2026-04-21T20:47:03.179Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:47:03.218Z [INFO]: Database indexes created successfully 
+2026-04-21T20:47:03.223Z [INFO]: Server running on port 5000 
+2026-04-21T20:47:03.224Z [INFO]: Environment: development 
+2026-04-21T20:47:09.207Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:47:09.242Z [INFO]: Database indexes created successfully 
+2026-04-21T20:47:09.245Z [INFO]: Server running on port 5000 
+2026-04-21T20:47:09.246Z [INFO]: Environment: development 
+2026-04-21T20:52:32.069Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T20:52:32.104Z [INFO]: Database indexes created successfully 
+2026-04-21T20:52:32.108Z [INFO]: Server running on port 5000 
+2026-04-21T20:52:32.109Z [INFO]: Environment: development 
+2026-04-21T21:07:06.568Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T21:07:06.606Z [INFO]: Database indexes created successfully 
+2026-04-21T21:07:06.610Z [INFO]: Server running on port 5000 
+2026-04-21T21:07:06.610Z [INFO]: Environment: development 
+2026-04-21T21:07:27.512Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T21:07:27.541Z [INFO]: Database indexes created successfully 
+2026-04-21T21:07:27.546Z [INFO]: Server running on port 5000 
+2026-04-21T21:07:27.547Z [INFO]: Environment: development 
+2026-04-21T21:30:14.439Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T21:30:14.497Z [INFO]: Database indexes created successfully 
+2026-04-21T21:30:14.503Z [INFO]: Server running on port 5000 
+2026-04-21T21:30:14.503Z [INFO]: Environment: development 
+2026-04-21T21:31:15.706Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T21:31:15.740Z [INFO]: Database indexes created successfully 
+2026-04-21T21:31:15.744Z [INFO]: Server running on port 5000 
+2026-04-21T21:31:15.744Z [INFO]: Environment: development 
+2026-04-21T21:31:29.031Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T21:31:29.061Z [INFO]: Database indexes created successfully 
+2026-04-21T21:31:29.066Z [INFO]: Server running on port 5000 
+2026-04-21T21:31:29.067Z [INFO]: Environment: development 
+2026-04-21T21:32:26.683Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T21:32:26.720Z [INFO]: Database indexes created successfully 
+2026-04-21T21:32:26.724Z [INFO]: Server running on port 5000 
+2026-04-21T21:32:26.724Z [INFO]: Environment: development 
+2026-04-21T21:32:42.832Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T21:32:42.879Z [INFO]: Database indexes created successfully 
+2026-04-21T21:32:42.882Z [INFO]: Server running on port 5000 
+2026-04-21T21:32:42.883Z [INFO]: Environment: development 
+2026-04-21T21:41:58.735Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T21:41:58.772Z [INFO]: Database indexes created successfully 
+2026-04-21T21:41:58.777Z [INFO]: Server running on port 5000 
+2026-04-21T21:41:58.778Z [INFO]: Environment: development 
+2026-04-21T21:52:32.036Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T21:52:32.076Z [INFO]: Database indexes created successfully 
+2026-04-21T21:52:32.080Z [INFO]: Server running on port 5000 
+2026-04-21T21:52:32.081Z [INFO]: Environment: development 
+2026-04-21T21:52:43.366Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T21:52:43.405Z [INFO]: Database indexes created successfully 
+2026-04-21T21:52:43.411Z [INFO]: Server running on port 5000 
+2026-04-21T21:52:43.411Z [INFO]: Environment: development 
+2026-04-21T21:57:34.352Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T21:57:34.383Z [INFO]: Database indexes created successfully 
+2026-04-21T21:57:34.388Z [INFO]: Server running on port 5000 
+2026-04-21T21:57:34.388Z [INFO]: Environment: development 
+2026-04-21T22:56:18.988Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T22:56:19.031Z [INFO]: Database indexes created successfully 
+2026-04-21T22:56:19.038Z [INFO]: Server running on port 5000 
+2026-04-21T22:56:19.038Z [INFO]: Environment: development 
+2026-04-21T22:56:22.533Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T22:56:22.564Z [INFO]: Database indexes created successfully 
+2026-04-21T22:56:22.569Z [INFO]: Server running on port 5000 
+2026-04-21T22:56:22.570Z [INFO]: Environment: development 
+2026-04-21T22:56:41.370Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T22:56:41.407Z [INFO]: Database indexes created successfully 
+2026-04-21T22:56:41.411Z [INFO]: Server running on port 5000 
+2026-04-21T22:56:41.412Z [INFO]: Environment: development 
+2026-04-21T22:57:02.548Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T22:57:02.586Z [INFO]: Database indexes created successfully 
+2026-04-21T22:57:02.591Z [INFO]: Server running on port 5000 
+2026-04-21T22:57:02.591Z [INFO]: Environment: development 
+2026-04-21T22:57:22.453Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T22:57:22.498Z [INFO]: Database indexes created successfully 
+2026-04-21T22:57:22.503Z [INFO]: Server running on port 5000 
+2026-04-21T22:57:22.503Z [INFO]: Environment: development 
+2026-04-21T22:57:34.200Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T22:57:34.236Z [INFO]: Database indexes created successfully 
+2026-04-21T22:57:34.240Z [INFO]: Server running on port 5000 
+2026-04-21T22:57:34.241Z [INFO]: Environment: development 
+2026-04-21T23:00:40.265Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T23:00:40.304Z [INFO]: Database indexes created successfully 
+2026-04-21T23:00:40.308Z [INFO]: Server running on port 5000 
+2026-04-21T23:00:40.308Z [INFO]: Environment: development 
+2026-04-21T23:01:23.139Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T23:01:23.174Z [INFO]: Database indexes created successfully 
+2026-04-21T23:01:23.179Z [INFO]: Server running on port 5000 
+2026-04-21T23:01:23.180Z [INFO]: Environment: development 
+2026-04-21T23:36:42.108Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T23:36:42.162Z [INFO]: Database indexes created successfully 
+2026-04-21T23:36:42.169Z [INFO]: Server running on port 5000 
+2026-04-21T23:36:42.170Z [INFO]: Environment: development 
+2026-04-21T23:36:59.107Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T23:36:59.144Z [INFO]: Database indexes created successfully 
+2026-04-21T23:36:59.148Z [INFO]: Server running on port 5000 
+2026-04-21T23:36:59.148Z [INFO]: Environment: development 
+2026-04-21T23:37:16.876Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T23:37:16.916Z [INFO]: Database indexes created successfully 
+2026-04-21T23:37:16.921Z [INFO]: Server running on port 5000 
+2026-04-21T23:37:16.921Z [INFO]: Environment: development 
+2026-04-21T23:37:27.623Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T23:37:27.667Z [INFO]: Database indexes created successfully 
+2026-04-21T23:37:27.672Z [INFO]: Server running on port 5000 
+2026-04-21T23:37:27.673Z [INFO]: Environment: development 
+2026-04-21T23:39:21.505Z [INFO]: MongoDB Connected: localhost 
+2026-04-21T23:39:21.550Z [INFO]: Database indexes created successfully 
+2026-04-21T23:39:21.554Z [INFO]: Server running on port 5000 
+2026-04-21T23:39:21.555Z [INFO]: Environment: development 
+2026-04-22T00:17:46.852Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:17:46.903Z [INFO]: Database indexes created successfully 
+2026-04-22T00:17:46.909Z [INFO]: Server running on port 5000 
+2026-04-22T00:17:46.910Z [INFO]: Environment: development 
+2026-04-22T00:33:50.134Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:33:50.204Z [INFO]: Database indexes created successfully 
+2026-04-22T00:33:50.211Z [INFO]: Server running on port 5000 
+2026-04-22T00:33:50.211Z [INFO]: Environment: development 
+2026-04-22T00:37:50.909Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:37:50.966Z [INFO]: Database indexes created successfully 
+2026-04-22T00:37:50.971Z [INFO]: Server running on port 5000 
+2026-04-22T00:37:50.973Z [INFO]: Environment: development 
+2026-04-22T00:40:28.198Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:40:28.238Z [INFO]: Database indexes created successfully 
+2026-04-22T00:40:28.242Z [INFO]: Server running on port 5000 
+2026-04-22T00:40:28.242Z [INFO]: Environment: development 
+2026-04-22T00:41:56.598Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:41:56.645Z [INFO]: Database indexes created successfully 
+2026-04-22T00:41:56.649Z [INFO]: Server running on port 5000 
+2026-04-22T00:41:56.649Z [INFO]: Environment: development 
+2026-04-22T00:42:20.597Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:42:20.659Z [INFO]: Database indexes created successfully 
+2026-04-22T00:42:20.664Z [INFO]: Server running on port 5000 
+2026-04-22T00:42:20.664Z [INFO]: Environment: development 
+2026-04-22T00:45:18.476Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:45:18.525Z [INFO]: Database indexes created successfully 
+2026-04-22T00:45:18.531Z [INFO]: Server running on port 5000 
+2026-04-22T00:45:18.531Z [INFO]: Environment: development 
+2026-04-22T00:47:44.066Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:47:44.101Z [INFO]: Database indexes created successfully 
+2026-04-22T00:47:44.107Z [INFO]: Server running on port 5000 
+2026-04-22T00:47:44.108Z [INFO]: Environment: development 
+2026-04-22T00:47:53.916Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:47:53.955Z [INFO]: Database indexes created successfully 
+2026-04-22T00:47:53.959Z [INFO]: Server running on port 5000 
+2026-04-22T00:47:53.959Z [INFO]: Environment: development 
+2026-04-22T00:48:03.414Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:48:03.450Z [INFO]: Database indexes created successfully 
+2026-04-22T00:48:03.454Z [INFO]: Server running on port 5000 
+2026-04-22T00:48:03.454Z [INFO]: Environment: development 
+2026-04-22T00:48:25.506Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:48:25.535Z [INFO]: Database indexes created successfully 
+2026-04-22T00:48:25.539Z [INFO]: Server running on port 5000 
+2026-04-22T00:48:25.539Z [INFO]: Environment: development 
+2026-04-22T00:50:26.007Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:50:26.055Z [INFO]: Database indexes created successfully 
+2026-04-22T00:50:26.059Z [INFO]: Server running on port 5000 
+2026-04-22T00:50:26.060Z [INFO]: Environment: development 
+2026-04-22T00:50:33.477Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:50:33.517Z [INFO]: Database indexes created successfully 
+2026-04-22T00:50:33.522Z [INFO]: Server running on port 5000 
+2026-04-22T00:50:33.522Z [INFO]: Environment: development 
+2026-04-22T00:50:41.768Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:50:41.805Z [INFO]: Database indexes created successfully 
+2026-04-22T00:50:41.809Z [INFO]: Server running on port 5000 
+2026-04-22T00:50:41.810Z [INFO]: Environment: development 
+2026-04-22T00:51:01.148Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:51:01.188Z [INFO]: Database indexes created successfully 
+2026-04-22T00:51:01.192Z [INFO]: Server running on port 5000 
+2026-04-22T00:51:01.192Z [INFO]: Environment: development 
+2026-04-22T00:51:04.113Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:51:04.146Z [INFO]: Database indexes created successfully 
+2026-04-22T00:51:04.149Z [INFO]: Server running on port 5000 
+2026-04-22T00:51:04.149Z [INFO]: Environment: development 
+2026-04-22T00:55:26.030Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:55:26.063Z [INFO]: Database indexes created successfully 
+2026-04-22T00:55:26.067Z [INFO]: Server running on port 5000 
+2026-04-22T00:55:26.067Z [INFO]: Environment: development 
+2026-04-22T00:56:52.839Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:56:52.903Z [INFO]: Database indexes created successfully 
+2026-04-22T00:56:52.909Z [INFO]: Server running on port 5000 
+2026-04-22T00:56:52.909Z [INFO]: Environment: development 
+2026-04-22T00:56:58.530Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:56:58.566Z [INFO]: Database indexes created successfully 
+2026-04-22T00:56:58.570Z [INFO]: Server running on port 5000 
+2026-04-22T00:56:58.570Z [INFO]: Environment: development 
+2026-04-22T00:58:02.081Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T00:58:02.117Z [INFO]: Database indexes created successfully 
+2026-04-22T00:58:02.121Z [INFO]: Server running on port 5000 
+2026-04-22T00:58:02.122Z [INFO]: Environment: development 
+2026-04-22T01:00:15.381Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:00:15.425Z [INFO]: Database indexes created successfully 
+2026-04-22T01:00:15.428Z [INFO]: Server running on port 5000 
+2026-04-22T01:00:15.429Z [INFO]: Environment: development 
+2026-04-22T01:00:56.548Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:00:56.582Z [INFO]: Database indexes created successfully 
+2026-04-22T01:00:56.586Z [INFO]: Server running on port 5000 
+2026-04-22T01:00:56.587Z [INFO]: Environment: development 
+2026-04-22T01:01:33.605Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:01:33.653Z [INFO]: Database indexes created successfully 
+2026-04-22T01:01:33.658Z [INFO]: Server running on port 5000 
+2026-04-22T01:01:33.659Z [INFO]: Environment: development 
+2026-04-22T01:01:42.042Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:01:42.079Z [INFO]: Database indexes created successfully 
+2026-04-22T01:01:42.083Z [INFO]: Server running on port 5000 
+2026-04-22T01:01:42.084Z [INFO]: Environment: development 
+2026-04-22T01:04:34.375Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:04:34.408Z [INFO]: Database indexes created successfully 
+2026-04-22T01:04:34.412Z [INFO]: Server running on port 5000 
+2026-04-22T01:04:34.412Z [INFO]: Environment: development 
+2026-04-22T01:04:42.526Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:04:42.557Z [INFO]: Database indexes created successfully 
+2026-04-22T01:04:42.561Z [INFO]: Server running on port 5000 
+2026-04-22T01:04:42.561Z [INFO]: Environment: development 
+2026-04-22T01:05:19.330Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:05:19.362Z [INFO]: Database indexes created successfully 
+2026-04-22T01:05:19.366Z [INFO]: Server running on port 5000 
+2026-04-22T01:05:19.366Z [INFO]: Environment: development 
+2026-04-22T01:06:30.880Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:06:30.920Z [INFO]: Database indexes created successfully 
+2026-04-22T01:06:30.924Z [INFO]: Server running on port 5000 
+2026-04-22T01:06:30.925Z [INFO]: Environment: development 
+2026-04-22T01:06:55.303Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:06:55.334Z [INFO]: Database indexes created successfully 
+2026-04-22T01:06:55.341Z [INFO]: Server running on port 5000 
+2026-04-22T01:06:55.345Z [INFO]: Environment: development 
+2026-04-22T01:08:20.756Z [ERROR]: SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (D:\tender-management-system\backend\node_modules\body-parser\lib\types\json.js:89:19)
+    at D:\tender-management-system\backend\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (D:\tender-management-system\backend\node_modules\raw-body\index.js:231:16)
+    at done (D:\tender-management-system\backend\node_modules\raw-body\index.js:220:7)
+    at IncomingMessage.onEnd (D:\tender-management-system\backend\node_modules\raw-body\index.js:280:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) 
+2026-04-22T01:08:34.731Z [ERROR]: SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (D:\tender-management-system\backend\node_modules\body-parser\lib\types\json.js:89:19)
+    at D:\tender-management-system\backend\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (D:\tender-management-system\backend\node_modules\raw-body\index.js:231:16)
+    at done (D:\tender-management-system\backend\node_modules\raw-body\index.js:220:7)
+    at IncomingMessage.onEnd (D:\tender-management-system\backend\node_modules\raw-body\index.js:280:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) 
+2026-04-22T01:08:37.383Z [ERROR]: SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (D:\tender-management-system\backend\node_modules\body-parser\lib\types\json.js:89:19)
+    at D:\tender-management-system\backend\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (D:\tender-management-system\backend\node_modules\raw-body\index.js:231:16)
+    at done (D:\tender-management-system\backend\node_modules\raw-body\index.js:220:7)
+    at IncomingMessage.onEnd (D:\tender-management-system\backend\node_modules\raw-body\index.js:280:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) 
+2026-04-22T01:08:43.951Z [ERROR]: SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (D:\tender-management-system\backend\node_modules\body-parser\lib\types\json.js:89:19)
+    at D:\tender-management-system\backend\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (D:\tender-management-system\backend\node_modules\raw-body\index.js:231:16)
+    at done (D:\tender-management-system\backend\node_modules\raw-body\index.js:220:7)
+    at IncomingMessage.onEnd (D:\tender-management-system\backend\node_modules\raw-body\index.js:280:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) 
+2026-04-22T01:08:45.759Z [ERROR]: SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (D:\tender-management-system\backend\node_modules\body-parser\lib\types\json.js:89:19)
+    at D:\tender-management-system\backend\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (D:\tender-management-system\backend\node_modules\raw-body\index.js:231:16)
+    at done (D:\tender-management-system\backend\node_modules\raw-body\index.js:220:7)
+    at IncomingMessage.onEnd (D:\tender-management-system\backend\node_modules\raw-body\index.js:280:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) 
+2026-04-22T01:08:47.786Z [ERROR]: SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (D:\tender-management-system\backend\node_modules\body-parser\lib\types\json.js:89:19)
+    at D:\tender-management-system\backend\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (D:\tender-management-system\backend\node_modules\raw-body\index.js:231:16)
+    at done (D:\tender-management-system\backend\node_modules\raw-body\index.js:220:7)
+    at IncomingMessage.onEnd (D:\tender-management-system\backend\node_modules\raw-body\index.js:280:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) 
+2026-04-22T01:15:23.907Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:15:23.946Z [INFO]: Database indexes created successfully 
+2026-04-22T01:15:23.950Z [INFO]: Server running on port 5000 
+2026-04-22T01:15:23.950Z [INFO]: Environment: development 
+2026-04-22T01:15:28.639Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:15:28.681Z [INFO]: Database indexes created successfully 
+2026-04-22T01:15:28.686Z [INFO]: Server running on port 5000 
+2026-04-22T01:15:28.686Z [INFO]: Environment: development 
+2026-04-22T01:22:48.935Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:22:48.965Z [INFO]: Database indexes created successfully 
+2026-04-22T01:22:48.969Z [INFO]: Server running on port 5000 
+2026-04-22T01:22:48.969Z [INFO]: Environment: development 
+2026-04-22T01:22:56.749Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:22:56.783Z [INFO]: Database indexes created successfully 
+2026-04-22T01:22:56.787Z [INFO]: Server running on port 5000 
+2026-04-22T01:22:56.788Z [INFO]: Environment: development 
+2026-04-22T01:23:04.376Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:23:04.407Z [INFO]: Database indexes created successfully 
+2026-04-22T01:23:04.411Z [INFO]: Server running on port 5000 
+2026-04-22T01:23:04.411Z [INFO]: Environment: development 
+2026-04-22T01:40:17.973Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:40:18.025Z [INFO]: Database indexes created successfully 
+2026-04-22T01:40:18.032Z [INFO]: Server running on port 5000 
+2026-04-22T01:40:18.033Z [INFO]: Environment: development 
+2026-04-22T01:45:50.678Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:45:50.713Z [INFO]: Database indexes created successfully 
+2026-04-22T01:45:50.717Z [INFO]: Server running on port 5000 
+2026-04-22T01:45:50.718Z [INFO]: Environment: development 
+2026-04-22T01:51:16.833Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:51:16.869Z [INFO]: Database indexes created successfully 
+2026-04-22T01:51:16.873Z [INFO]: Server running on port 5000 
+2026-04-22T01:51:16.873Z [INFO]: Environment: development 
+2026-04-22T01:58:39.019Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T01:58:39.053Z [INFO]: Database indexes created successfully 
+2026-04-22T01:58:39.058Z [INFO]: Server running on port 5000 
+2026-04-22T01:58:39.059Z [INFO]: Environment: development 
+2026-04-22T02:16:06.279Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T02:16:06.322Z [INFO]: Database indexes created successfully 
+2026-04-22T02:16:06.329Z [INFO]: Server running on port 5000 
+2026-04-22T02:16:06.330Z [INFO]: Environment: development 
+2026-04-22T02:16:43.530Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T02:16:43.568Z [INFO]: Database indexes created successfully 
+2026-04-22T02:16:43.571Z [INFO]: Server running on port 5000 
+2026-04-22T02:16:43.572Z [INFO]: Environment: development 
+2026-04-22T02:21:03.509Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T02:21:03.551Z [INFO]: Database indexes created successfully 
+2026-04-22T02:21:03.556Z [INFO]: Server running on port 5000 
+2026-04-22T02:21:03.556Z [INFO]: Environment: development 
+2026-04-22T02:40:45.037Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T02:40:45.079Z [INFO]: Database indexes created successfully 
+2026-04-22T02:40:45.085Z [INFO]: Server running on port 5000 
+2026-04-22T02:40:45.085Z [INFO]: Environment: development 
+2026-04-22T02:52:59.794Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T02:52:59.830Z [INFO]: Database indexes created successfully 
+2026-04-22T02:52:59.834Z [INFO]: Server running on port 5000 
+2026-04-22T02:52:59.835Z [INFO]: Environment: development 
+2026-04-22T04:46:51.920Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T04:46:52.007Z [INFO]: Database indexes created successfully 
+2026-04-22T04:46:52.019Z [INFO]: Server running on port 5000 
+2026-04-22T04:46:52.020Z [INFO]: Environment: development 
+2026-04-22T04:47:04.648Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T04:47:04.716Z [INFO]: Database indexes created successfully 
+2026-04-22T04:47:04.724Z [INFO]: Server running on port 5000 
+2026-04-22T04:47:04.725Z [INFO]: Environment: development 
+2026-04-22T04:47:13.992Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T04:47:14.060Z [INFO]: Database indexes created successfully 
+2026-04-22T04:47:14.117Z [INFO]: Server running on port 5000 
+2026-04-22T04:47:14.123Z [INFO]: Environment: development 
+2026-04-22T04:47:24.947Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T04:47:25.019Z [INFO]: Database indexes created successfully 
+2026-04-22T04:47:25.027Z [INFO]: Server running on port 5000 
+2026-04-22T04:47:25.028Z [INFO]: Environment: development 
+2026-04-22T04:47:32.946Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T04:47:32.999Z [INFO]: Database indexes created successfully 
+2026-04-22T04:47:33.005Z [INFO]: Server running on port 5000 
+2026-04-22T04:47:33.006Z [INFO]: Environment: development 
+2026-04-22T05:07:02.199Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:07:02.251Z [INFO]: Database indexes created successfully 
+2026-04-22T05:07:02.255Z [INFO]: Server running on port 5000 
+2026-04-22T05:07:02.256Z [INFO]: Environment: development 
+2026-04-22T05:07:35.632Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:07:35.665Z [INFO]: Database indexes created successfully 
+2026-04-22T05:08:15.255Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:08:15.299Z [INFO]: Database indexes created successfully 
+2026-04-22T05:08:15.304Z [INFO]: Server running on port 5000 
+2026-04-22T05:08:15.304Z [INFO]: Environment: development 
+2026-04-22T05:09:24.019Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:09:24.051Z [INFO]: Database indexes created successfully 
+2026-04-22T05:09:24.054Z [INFO]: Server running on port 5000 
+2026-04-22T05:09:24.055Z [INFO]: Environment: development 
+2026-04-22T05:09:51.701Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:09:51.729Z [INFO]: Database indexes created successfully 
+2026-04-22T05:09:51.732Z [INFO]: Server running on port 5000 
+2026-04-22T05:09:51.733Z [INFO]: Environment: development 
+2026-04-22T05:10:42.929Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:10:42.963Z [INFO]: Database indexes created successfully 
+2026-04-22T05:10:42.966Z [INFO]: Server running on port 5000 
+2026-04-22T05:10:42.966Z [INFO]: Environment: development 
+2026-04-22T05:13:25.249Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:13:25.286Z [INFO]: Database indexes created successfully 
+2026-04-22T05:13:25.290Z [INFO]: Server running on port 5000 
+2026-04-22T05:13:25.298Z [INFO]: Environment: development 
+2026-04-22T05:13:35.390Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:13:35.422Z [INFO]: Database indexes created successfully 
+2026-04-22T05:13:35.426Z [INFO]: Server running on port 5000 
+2026-04-22T05:13:35.427Z [INFO]: Environment: development 
+2026-04-22T05:14:56.796Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:14:56.823Z [INFO]: Database indexes created successfully 
+2026-04-22T05:17:01.943Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:17:01.976Z [INFO]: Database indexes created successfully 
+2026-04-22T05:17:01.979Z [INFO]: Server running on port 5001 
+2026-04-22T05:17:01.979Z [INFO]: Environment: development 
+2026-04-22T05:17:26.399Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:17:26.406Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:17:26.439Z [INFO]: Database indexes created successfully 
+2026-04-22T05:17:26.440Z [INFO]: Database indexes created successfully 
+2026-04-22T05:17:26.442Z [INFO]: Server running on port 5001 
+2026-04-22T05:17:26.443Z [INFO]: Environment: development 
+2026-04-22T05:17:33.209Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:17:33.241Z [INFO]: Database indexes created successfully 
+2026-04-22T05:17:33.244Z [INFO]: Server running on port 5001 
+2026-04-22T05:17:33.244Z [INFO]: Environment: development 
+2026-04-22T05:17:44.772Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:17:44.804Z [INFO]: Database indexes created successfully 
+2026-04-22T05:17:54.502Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:17:54.533Z [INFO]: Database indexes created successfully 
+2026-04-22T05:17:54.536Z [INFO]: Server running on port 5001 
+2026-04-22T05:17:54.536Z [INFO]: Environment: development 
+2026-04-22T05:17:56.120Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:17:56.148Z [INFO]: Database indexes created successfully 
+2026-04-22T05:18:00.351Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:18:00.389Z [INFO]: Database indexes created successfully 
+2026-04-22T05:18:00.393Z [INFO]: Server running on port 5001 
+2026-04-22T05:18:00.393Z [INFO]: Environment: development 
+2026-04-22T05:19:49.385Z [INFO]: MongoDB Connected: localhost 
+2026-04-22T05:19:49.436Z [INFO]: Database indexes created successfully 
+2026-04-22T05:19:49.440Z [INFO]: Server running on port 5001 
+2026-04-22T05:19:49.441Z [INFO]: Environment: development 
