@@ -697,3 +697,7 @@
 2026-04-22T09:19:20.500Z [INFO]: Database indexes created successfully 
 2026-04-22T09:19:20.505Z [INFO]: Server running on port 5000 
 2026-04-22T09:19:20.505Z [INFO]: Environment: development 
+2026-04-22T10:05:00.714Z [INFO]: MongoDB Connected: ac-2jld1tv-shard-00-01.s6fhkr0.mongodb.net 
+2026-04-22T10:05:01.689Z [INFO]: Database indexes created successfully 
+2026-04-22T10:05:01.694Z [INFO]: Server running on port 5000 
+2026-04-22T10:05:01.695Z [INFO]: Environment: development 
